@@ -2,10 +2,10 @@
 <Module>
     <Name value="Parrying Daggers" />
     <Id value="ParryingDaggers" />
-    <Version value="v1.0" />
+    <Version value="v1.0.0" />
     <ModuleCategory value="Singleplayer" />
     <ModuleType value="Community" />
-    <SubModules>
+    <!-- <SubModules>
         <SubModule>
             <Name value="Parrying Daggers" />
             <DLLName value="ParryingDaggers.dll" />
@@ -15,6 +15,6 @@
                 <Tag key="IsNoRenderModeElement" value="false" />
             </Tags>
         </SubModule>
-    </SubModules>
+    </SubModules> -->
     <Xmls />
 </Module>
