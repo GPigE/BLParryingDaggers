@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module>
+    <Name value="Parrying Daggers" />
+    <Id value="ParryingDaggers" />
+    <Version value="v1.0" />
+    <ModuleCategory value="Singleplayer" />
+    <ModuleType value="Community" />
+    <SubModules>
+        <SubModule>
+            <Name value="Parrying Daggers" />
+            <DLLName value="ParryingDaggers.dll" />
+            <SubModuleClassType value="ParryingDaggers.Main" />
+            <Tags>
+                <Tag key="DedicatedServerType" value="none" />
+                <Tag key="IsNoRenderModeElement" value="false" />
+            </Tags>
+        </SubModule>
+    </SubModules>
+    <Xmls />
+</Module>
