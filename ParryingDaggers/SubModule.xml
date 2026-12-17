@@ -5,16 +5,12 @@
     <Version value="v1.0.0" />
     <ModuleCategory value="Singleplayer" />
     <ModuleType value="Community" />
-    <!-- <SubModules>
-        <SubModule>
-            <Name value="Parrying Daggers" />
-            <DLLName value="ParryingDaggers.dll" />
-            <SubModuleClassType value="ParryingDaggers.Main" />
-            <Tags>
-                <Tag key="DedicatedServerType" value="none" />
-                <Tag key="IsNoRenderModeElement" value="false" />
-            </Tags>
-        </SubModule>
-    </SubModules> -->
+    <DependedModules>
+        <DependedModule Id="Native" />
+        <DependedModule Id="SandBoxCore" />
+        <DependedModule Id="Sandbox" />
+        <DependedModule Id="StoryMode" />
+    </DependedModules>
+    <SubModules />
     <Xmls />
 </Module>
