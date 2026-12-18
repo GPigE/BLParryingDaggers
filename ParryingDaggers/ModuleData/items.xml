@@ -96,7 +96,9 @@
     Type="Shield"
     item_holsters="dagger_left_hip:dagger_right_hip"
     has_lower_holster_priority="true"
-    holster_position_shift="0,0,0">
+    holster_position_shift="0,0,0"
+    scale_factor="2.1"
+  >
     <ItemComponent>
       <Weapon
         weapon_class="LargeShield"
@@ -107,7 +109,7 @@
         speed_rating="120"
         physics_material="metal_weapon"
         item_usage="hand_shield"
-        position="0.0, 0.0, 0.0"
+        position="0.0, 0.0, -0.05"
         rotation="0.0, 0.0, -90.0"
         weapon_length="1"
         center_of_mass="0, 0, 0"
@@ -137,7 +139,8 @@
     Type="Shield"
     item_holsters="dagger_left_hip:dagger_right_hip"
     has_lower_holster_priority="true"
-    holster_position_shift="0,0,0">
+    holster_position_shift="0,0,0"
+    scale_factor="2.1">
     <ItemComponent>
       <Weapon
         weapon_class="LargeShield"
