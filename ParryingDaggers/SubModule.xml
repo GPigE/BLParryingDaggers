@@ -2,7 +2,7 @@
 <Module>
     <Name value="Parrying Daggers" />
     <Id value="ParryingDaggers" />
-    <Version value="v1.0.0" />
+    <Version value="v0.1.0" />
     <ModuleCategory value="Singleplayer" />
     <ModuleType value="Community" />
     <DependedModules>
